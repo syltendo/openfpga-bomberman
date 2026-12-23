@@ -25,7 +25,7 @@ In the main menu:
 - **Bomber Man World - New Dyna Blaster**
 - **Bomber Man - Dynablaster**
 
-Under Alternatives: Atomic Punk (US), Bomber Man (Japan), Bomber Man World (Japan), Bomber Man World (Japan, revised sound hardware) and New Atomic Punk - Global Quest (US).
+Under Alternatives: Atomic Punk (US), Bomber Man (Japan), Bomber Man World (Japan), Bomber Man World (Japan, revised sound hardware) and New Atomic Punk.
 
 ## Controls
 
