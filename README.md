@@ -1,6 +1,6 @@
 # Bomberman Pocket
 
-Bomber Man World and Dynablaster / Bomber Man (Irem M90 / M97 arcade hardware, 1991-1992) for the Analogue Pocket.
+Bomberman World and Dynablaster / Bomberman (Irem M90 / M97 arcade hardware, 1991-1992) for the Analogue Pocket.
 
 This repo is a Pocket port of Martin Donlon's Irem M90 MiSTer core, built on Jotego's jtframe framework.
 
@@ -13,7 +13,7 @@ Grab the latest zip from the [Releases](https://github.com/syltendo/openfpga-bom
 ## Install
 
 1. Unzip at the root of your Pocket SD card.
-2. Build your ROMs from your own MAME sets with the mra tool (the .mra files are in `Assets/bomberman/syltendo.bomberman`, next to the game entries, with more versions in its `_alternatives/` folder): `bbmanw.rom` for Bomber Man World and `dynablst.rom` for Dynablaster / Bomber Man.
+2. Build your ROMs from your own MAME sets with the mra tool (the .mra files are in `Assets/bomberman/syltendo.bomberman`, next to the game entries, with more versions in its `_alternatives/` folder): `bbmanw.rom` for Bomberman World and `dynablst.rom` for Dynablaster / Bomberman.
 3. Place the .rom files in `Assets/bomberman/common`.
 
 No ROMs are included in this repo or in the release zip.
@@ -22,10 +22,10 @@ No ROMs are included in this repo or in the release zip.
 
 In the main menu:
 
-- **Bomber Man World - New Dyna Blaster**
-- **Bomber Man - Dynablaster**
+- **Bomberman World - New Dynablaster**
+- **Bomberman - Dynablaster**
 
-Under Alternatives: Atomic Punk (US), Bomber Man (Japan), Bomber Man World (Japan), Bomber Man World (Japan, revised sound hardware) and New Atomic Punk.
+Under Alternatives: Atomic Punk (US), Bomberman (Japan), Bomberman World (Japan), Bomberman World (Japan, revised sound hardware) and New Atomic Punk.
 
 ## Controls
 
