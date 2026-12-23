@@ -23,7 +23,7 @@ No ROMs are included in this repo or in the release zip.
 In the main menu:
 
 - **Bomber Man World - New Dyna Blaster - Global Quest**
-- **Dynablaster - Bomber Man**
+- **Bomber Man - Dynablaster**
 
 Under Alternatives: Atomic Punk (US), Bomber Man (Japan), Bomber Man World (Japan), Bomber Man World (Japan, revised sound hardware) and New Atomic Punk - Global Quest (US).
 
