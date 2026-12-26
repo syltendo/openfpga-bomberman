@@ -1,6 +1,6 @@
 # Bomberman Pocket
 
-Bomberman World and Dynablaster / Bomberman (Irem M90 / M97 arcade hardware, 1991-1992) for the Analogue Pocket.
+Bomberman and Bomberman World (Irem M90 / M97 arcade hardware, 1991-1992) for the Analogue Pocket.
 
 This repo is a Pocket port of Martin Donlon's Irem M90 MiSTer core, built on Jotego's jtframe framework.
 
